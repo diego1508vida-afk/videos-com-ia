@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crie Vídeos Cinematográficos com IA | Guia Prático · Diego Oliveira</title>
+<meta name="description" content="Aprenda o passo a passo exato para criar vídeos cinematográficos com inteligência artificial, sem câmera, sem estúdio e sem equipe. Acesso imediato por R$ 29,90.">
+<meta property="og:title" content="Esses vídeos foram feitos com IA. Aprenda a fazer o seu.">
+<meta property="og:description" content="Guia Prático de Criação de Vídeos com IA · R$ 29,90 · acesso imediato">
+<meta property="og:image" content="hero.jpg">
+<meta name="theme-color" content="#07060a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07060a;--card:#120f16;--line:#251f2c;--gold:#f2c14e;--gold2:#ffe39a;--txt:#f5f1ea;--mut:#a9a2b4;--green:#21c55d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.w{max-width:760px;margin:0 auto;padding:0 20px}
+.gold{background:linear-gradient(100deg,var(--gold2),var(--gold) 45%,#d99a1c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.serif{font-family:Cinzel,serif;letter-spacing:.5px}
+/* top ribbon */
+.rib{background:linear-gradient(90deg,#1a1408,#2a1f08,#1a1408);border-bottom:1px solid #3a2c0d;text-align:center;font-size:12.5px;font-weight:700;padding:9px 12px;letter-spacing:.3px}
+.rib b{color:var(--gold)}
+/* hero */
+.hero{position:relative;padding:34px 0 10px;text-align:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-20% -40% auto;height:520px;background:radial-gradient(circle at 50% 30%,rgba(242,193,78,.22),transparent 60%);pointer-events:none}
+.kick{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(242,193,78,.35);background:rgba(242,193,78,.08);color:var(--gold);font-weight:800;font-size:11.5px;letter-spacing:2px;padding:7px 14px;border-radius:40px;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 0 0 rgba(255,77,77,.6);animation:ping 1.6s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(255,77,77,0)}100%{box-shadow:0 0 0 0 rgba(255,77,77,0)}}
+h1{font-size:clamp(30px,7.4vw,50px);line-height:1.06;font-weight:900;letter-spacing:-1px;margin:16px 0 14px}
+.sub{font-size:clamp(16px,4.2vw,19px);color:#d9d3e2;max-width:600px;margin:0 auto}
+.sub b{color:#fff}
+.phone{position:relative;margin:26px auto 14px;width:min(78vw,330px);border-radius:28px;padding:7px;background:linear-gradient(160deg,#3a2d10,#0c0a0f 40%,#3a2d10);box-shadow:0 30px 80px rgba(242,193,78,.18),0 0 0 1px rgba(242,193,78,.25)}
+.phone video{width:100%;aspect-ratio:9/16;display:block;border-radius:22px;background:#000;object-fit:cover}
+.unmute{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);background:rgba(0,0,0,.7);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);color:#fff;font:700 13px Montserrat;padding:9px 16px;border-radius:30px;cursor:pointer;white-space:nowrap}
+.badge-ia{position:absolute;top:18px;left:18px;background:rgba(0,0,0,.65);border:1px solid rgba(242,193,78,.5);color:var(--gold);font-size:10.5px;font-weight:800;letter-spacing:1px;padding:5px 9px;border-radius:8px}
+.cta{display:block;width:100%;max-width:520px;margin:0 auto;text-decoration:none;text-align:center;background:linear-gradient(180deg,#34e27a,#16a34a);color:#04130a;font-weight:900;font-size:clamp(17px,4.6vw,21px);padding:19px 18px;border-radius:16px;text-transform:uppercase;letter-spacing:.2px;box-shadow:0 12px 34px rgba(33,197,93,.35),inset 0 -3px 0 rgba(0,0,0,.18);animation:pulse 2.2s infinite}
+.cta small{display:block;text-transform:none;font-size:12.5px;font-weight:700;opacity:.85;margin-top:3px}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.022)}}
+.price-hint{margin:12px 0 4px;color:var(--mut);font-size:14px}
+.price-hint b{color:#fff;font-size:16px}
+.trust{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+.trust span{font-size:12px;color:#cfc8da;background:#15111a;border:1px solid var(--line);padding:6px 10px;border-radius:9px}
+/* sections */
+section{padding:54px 0}
+.lab{text-align:center;color:var(--gold);font-weight:800;font-size:11.5px;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(25px,6vw,38px);line-height:1.12;font-weight:900;text-align:center;letter-spacing:-.5px;margin-bottom:14px}
+.lead{text-align:center;color:#cfc8da;font-size:16.5px;max-width:600px;margin:0 auto 24px}
+/* reel gallery */
+.reel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 14px;margin:0 -20px;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.clip{flex:0 0 min(58vw,240px);scroll-snap-align:center;position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+.clip video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
+.clip .tag{position:absolute;left:10px;bottom:10px;right:10px;background:linear-gradient(transparent,rgba(0,0,0,.85));padding:30px 6px 4px;font-size:13px;font-weight:800}
+.clip .tag i{display:block;font-style:normal;font-weight:600;font-size:11px;color:var(--gold)}
+.swipe{text-align:center;color:var(--mut);font-size:12.5px;margin-top:4px}
+/* compare */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.vs div{border-radius:16px;padding:18px 16px;border:1px solid var(--line);background:var(--card)}
+.vs .old{opacity:.85}
+.vs h4{font-size:13px;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}
+.vs .old h4{color:#ff8a8a}.vs .new h4{color:var(--green)}
+.vs .new{border-color:rgba(33,197,93,.45);background:linear-gradient(180deg,#0f1a13,#0d1410)}
+.vs li{list-style:none;font-size:14px;margin-bottom:8px;color:#ddd6e6}
+/* steps */
+.steps{display:grid;gap:12px}
+.step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.num{flex:0 0 42px;height:42px;border-radius:12px;background:linear-gradient(160deg,var(--gold2),var(--gold));color:#1b1405;font-weight:900;font-size:18px;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:16.5px;font-weight:800;margin-bottom:2px}
+.step p{color:var(--mut);font-size:14.5px}
+/* uses */
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.use{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px}
+.use b{display:block;font-size:15px;margin:4px 0 2px}
+.use span{color:var(--mut);font-size:13px}
+.use .e{font-size:22px}
+/* inside */
+.inside{background:linear-gradient(180deg,#141018,#0d0b10);border:1px solid var(--line);border-radius:20px;padding:22px}
+.inside li{list-style:none;display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed #2a2331;font-size:15px}
+.inside li:last-child{border:0}
+.inside li:before{content:"✦";color:var(--gold);flex:0 0 auto}
+/* money */
+.money{border:1px solid rgba(242,193,78,.35);background:radial-gradient(circle at 80% 0%,rgba(242,193,78,.14),transparent 55%),var(--card);border-radius:20px;padding:22px;text-align:center}
+.money .big{font-size:clamp(34px,9vw,50px);font-weight:900;margin:6px 0}
+.money p{color:#d6cfe0}
+.money small{display:block;color:var(--mut);font-size:12px;margin-top:10px}
+/* author */
+.author{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.author img{width:96px;height:128px;object-fit:cover;border-radius:14px;border:1px solid rgba(242,193,78,.4)}
+.author h3{font-size:18px;font-weight:900}
+.author p{color:var(--mut);font-size:14px;margin-top:4px}
+/* offer */
+.offer{position:relative;border-radius:24px;padding:28px 22px 24px;text-align:center;background:linear-gradient(180deg,#1a140a,#0e0b07);border:2px solid var(--gold);box-shadow:0 0 0 7px rgba(242,193,78,.07),0 30px 80px rgba(242,193,78,.12)}
+.ribbon{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--gold2),var(--gold));color:#1b1405;font-weight:900;font-size:12px;letter-spacing:1.5px;padding:6px 14px;border-radius:30px;white-space:nowrap}
+.offer h3{font-size:20px;font-weight:900;margin:8px 0 14px}
+.stack{text-align:left;margin:0 auto 18px;max-width:440px}
+.stack li{list-style:none;display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #2a2212;font-size:14.5px}
+.stack li span:first-child:before{content:"✅ "}
+.stack li em{font-style:normal;color:var(--mut);font-size:13px;white-space:nowrap}
+.now{color:var(--mut);font-size:15px}
+.price{font-size:clamp(60px,17vw,86px);font-weight:900;line-height:1;margin:2px 0 4px}
+.price sup{font-size:.34em;vertical-align:top;position:relative;top:.5em;margin-right:4px}
+.price .c{font-size:.42em}
+.ou{color:#d6cfe0;font-size:14.5px;margin-bottom:18px}
+.pay{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:12px;color:#cfc8da}
+.pay span{background:#16120b;border:1px solid #2f2614;padding:6px 10px;border-radius:8px}
+/* guarantee */
+.guar{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.seal{flex:0 0 92px;height:92px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,#2a2008,#120d04);border:3px solid var(--gold);color:var(--gold);font-weight:900;line-height:1}
+.seal b{font-size:30px}.seal span{font-size:10px;letter-spacing:1px}
+.guar h3{font-size:18px;font-weight:900;margin-bottom:4px}
+.guar p{color:var(--mut);font-size:14.5px}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 16px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;font-size:15.5px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-size:20px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--mut);margin-top:9px;font-size:14.5px}
+footer{color:#6f6879;font-size:11.5px;text-align:center;padding:34px 20px 120px;line-height:1.6}
+/* sticky */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(7,6,10,.92);backdrop-filter:blur(10px);border-top:1px solid #2a2331;padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:.35s}
+.sticky.show{transform:none}
+.sticky .p{flex:1;font-size:12px;color:var(--mut);line-height:1.25}
+.sticky .p b{display:block;color:#fff;font-size:17px}
+.sticky a{flex:0 0 auto;text-decoration:none;background:linear-gradient(180deg,#34e27a,#16a34a);color:#04130a;font-weight:900;font-size:14.5px;padding:13px 18px;border-radius:12px;text-transform:uppercase}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+@media(max-width:420px){.vs{grid-template-columns:1fr}.uses{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<div class="rib">🎬 Acesso imediato · <b>R$ 29,90</b> · Garantia de 7 dias</div>
+
+<header class="hero">
+ <div class="w">
+  <span class="kick"><span class="dot"></span>Feito 100% com inteligência artificial</span>
+  <h1>Sem câmera. Sem estúdio. Sem equipe.<br><span class="gold">Só você e a IA.</span></h1>
+  <p class="sub">Todos os vídeos desta página foram criados com inteligência artificial. <b>Eu te mostro o passo a passo exato</b> para você criar o seu ainda hoje, mesmo que nunca tenha editado nada.</p>
+
+  <div class="phone">
+   <span class="badge-ia">CRIADO COM IA</span>
+   <video id="hv" src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline preload="auto"></video>
+   <button class="unmute" id="um">🔊 Toque para ouvir</button>
+  </div>
+
+  <a class="cta" href="https://pay.kiwify.com.br/ZTiIEne">Quero aprender agora<small>Acesso imediato por apenas R$ 29,90</small></a>
+  <div class="trust"><span>🔒 Compra segura Kiwify</span><span>⚡ Acesso na hora</span><span>✅ 7 dias de garantia</span></div>
+ </div>
+</header>
+
+<section class="rv">
+ <div class="w">
+  <div class="lab">Veja do que você vai ser capaz</div>
+  <h2>Cenas de cinema.<br><span class="gold">Feitas no celular, com IA.</span></h2>
+  <p class="lead">Testemunhos, histórias bíblicas, vídeos emocionais que viralizam. Arraste para o lado e assista:</p>
+  <div class="reel">
+   <div class="clip"><video src="anjo.mp4" poster="anjo.jpg" muted loop playsinline preload="metadata"></video><div class="tag">O anjo na estrada<i>Oração que protege</i></div></div>
+   <div class="clip"><video src="gigante.mp4" poster="gigante.jpg" muted loop playsinline preload="metadata"></video><div class="tag">O gigante derrotado<i>Cena épica bíblica</i></div></div>
+   <div class="clip"><video src="rua.mp4" poster="rua.jpg" muted loop playsinline preload="metadata"></video><div class="tag">Evangelismo na rua<i>O mundo espiritual revelado</i></div></div>
+   <div class="clip"><video src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KSpZhmMHtRbildA89ggzKa2ANv/2ab5c8bf-9791-48a4-85db-0e9398f56ef0.mp4" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3KSpZhmMHtRbildA89ggzKa2ANv/91465607-3cba-497d-9c63-8dc21bb1d09c.jpg" muted loop playsinline preload="none"></video><div class="tag">O urso do semáforo<i>História que emociona</i></div></div>
+  </div>
+  <p class="swipe">← arraste para ver mais →</p>
+ </div>
+</section>
+
+<section class="rv" style="padding-top:10px">
+ <div class="w">
+  <div class="lab">O jeito antigo x o jeito novo</div>
+  <h2>Antes, um vídeo assim custava <span class="gold">uma produtora inteira</span></h2>
+  <div class="vs">
+   <div class="old"><h4>❌ Do jeito antigo</h4><ul><li>Câmera, luz e cenário</li><li>Atores e figurino</li><li>Semanas de edição</li><li>Milhares de reais</li></ul></div>
+   <div class="new"><h4>✅ Com o Guia</h4><ul><li>Só o seu celular</li><li>Sua foto vira o personagem</li><li>Prompts prontos para copiar</li><li>Pronto no mesmo dia</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="rv" style="padding-top:10px">
+ <div class="w">
+  <div class="lab">Como funciona</div>
+  <h2>Do zero ao vídeo pronto<br><span class="gold">em 3 passos</span></h2>
+  <div class="steps">
+   <div class="step"><div class="num">1</div><div><h3>Conte a história</h3><p>Você escolhe a história (um testemunho, uma cena bíblica, um momento da sua vida) e a IA escreve o roteiro com o prompt que eu te entrego.</p></div></div>
+   <div class="step"><div class="num">2</div><div><h3>Gere as cenas com o seu rosto</h3><p>Com as suas fotos e os prompts prontos, as cenas saem cinematográficas e com o mesmo rosto do começo ao fim.</p></div></div>
+   <div class="step"><div class="num">3</div><div><h3>Edite e publique</h3><p>Junte as cenas, coloque música e legenda e exporte no formato certo para Reels, TikTok e Shorts.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="rv" style="padding-top:10px">
+ <div class="w">
+  <div class="lab">O que você pode criar</div>
+  <h2>Um método.<br><span class="gold">Infinitas possibilidades.</span></h2>
+  <div class="uses">
+   <div class="use"><span class="e">🕊️</span><b>Testemunhos</b><span>“Eu do passado encontra o eu de hoje”</span></div>
+   <div class="use"><span class="e">📖</span><b>Cenas bíblicas</b><span>Anjos, batalhas, milagres</span></div>
+   <div class="use"><span class="e">❤️</span><b>Histórias virais</b><span>Pai, mãe, superação</span></div>
+   <div class="use"><span class="e">⛪</span><b>Igreja e eventos</b><span>Chamadas de congresso e cultos</span></div>
+   <div class="use"><span class="e">🎁</span><b>Presentes</b><span>Homenagens que fazem chorar</span></div>
+   <div class="use"><span class="e">💼</span><b>Clientes</b><span>Venda como serviço</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="rv" style="padding-top:10px">
+ <div class="w">
+  <div class="lab">O que tem dentro</div>
+  <h2>Tudo mastigado,<br><span class="gold">do roteiro à edição</span></h2>
+  <ul class="inside">
+   <li>Como transformar uma história real em vídeo emocional</li>
+   <li>Prompt pronto para a IA escrever o seu roteiro</li>
+   <li>Como organizar as fotos para o rosto ficar fiel</li>
+   <li>O fluxo de criação das cenas, passo a passo</li>
+   <li>A fórmula do prompt perfeito: personagem, cenário, ação, câmera, luz e continuidade</li>
+   <li>Prompts prontos para copiar e colar, cena por cena</li>
+   <li>Checklist para revisar cada cena antes de seguir</li>
+   <li>Edição final: cortes, áudio, legenda e exportação 9:16</li>
+   <li>Como publicar para alcançar mais pessoas</li>
+   <li>Como cobrar e vender esse vídeo como serviço</li>
+   <li><b>Bônus:</b> roteiros extras prontos para usar</li>
+  </ul>
+ </div>
+</section>
+
+<section class="rv" style="padding-top:10px">
+ <div class="w">
+  <div class="money">
+   <div class="lab" style="margin:0">E tem mais</div>
+   <p>Tem gente pagando por um vídeo assim de presente, para a igreja ou para o próprio perfil. Um vídeo personalizado sai fácil por</p>
+   <div class="big gold">R$ 300 ou mais</div>
+   <p><b>Um único vídeo vendido paga o Guia 10 vezes.</b></p>
+   <small>Exemplo de preço praticado no mercado. O resultado depende da sua dedicação e divulgação; não há garantia de ganhos.</small>
+  </div>
+ </div>
+</section>
+
+<section class="rv" style="padding-top:10px">
+ <div class="w">
+  <div class="author">
+   <img src="autor.jpg" alt="Diego Oliveira">
+   <div><div class="lab" style="text-align:left;margin-bottom:4px">Quem vai te ensinar</div><h3>Diego Oliveira</h3><p>Evangelista e criador de conteúdo com quase <b style="color:#fff">2 milhões de seguidores</b> somando as redes sociais. Todos os vídeos desta página foram feitos por ele com o método que está no Guia.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="rv" id="oferta" style="padding-top:20px">
+ <div class="w">
+  <div class="offer">
+   <div class="ribbon">OFERTA DE ENTRADA</div>
+   <h3>Guia Prático: Criação de Vídeos com IA</h3>
+   <ul class="stack">
+    <li><span>Guia completo em 11 etapas</span></li>
+    <li><span>Prompts prontos para copiar e colar</span></li>
+    <li><span>Fórmula do prompt perfeito</span></li>
+    <li><span>Checklist de revisão + edição final</span></li>
+    <li><span>Como vender o vídeo como serviço</span></li>
+    <li><span>Roteiros bônus</span></li>
+   </ul>
+   <div class="now">Tudo isso hoje por apenas</div>
+   <div class="price"><sup>R$</sup>29<span class="c">,90</span></div>
+   <div class="ou">pagamento único · Pix ou cartão · acesso imediato</div>
+   <a class="cta" href="https://pay.kiwify.com.br/ZTiIEne">Quero meu acesso agora<small>Menos que uma pizza. Para sempre seu.</small></a>
+   <div class="pay"><span>💠 Pix</span><span>💳 Cartão</span><span>🔒 Kiwify</span><span>⚡ Acesso imediato</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="rv" style="padding-top:10px">
+ <div class="w">
+  <div class="guar"><div class="seal"><b>7</b><span>DIAS</span></div><div><h3>Garantia incondicional</h3><p>Comprou, abriu e não gostou? Em até 7 dias você pede o reembolso pela Kiwify e recebe 100% do valor de volta. O risco é todo meu.</p></div></div>
+ </div>
+</section>
+
+<section class="rv" style="padding-top:10px">
+ <div class="w">
+  <div class="lab">Dúvidas</div>
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Nunca mexi com IA nem com edição. Consigo?</summary><p>Sim. O Guia foi feito para iniciantes: você recebe os prompts prontos e segue a ordem, etapa por etapa.</p></details>
+  <details><summary>Preciso de computador ou equipamento caro?</summary><p>Não. Dá para fazer pelo celular. Você só precisa de internet e das suas fotos.</p></details>
+  <details><summary>Quais ferramentas vou usar?</summary><p>ChatGPT, Higgsfield (com Kling e outros modelos) e CapCut. Algumas têm planos pagos ou créditos; o Guia mostra como gastar pouco.</p></details>
+  <details><summary>Como recebo o acesso?</summary><p>Logo após a confirmação do pagamento você recebe o acesso no seu e-mail, pela Kiwify. No Pix, a liberação é quase imediata.</p></details>
+  <details><summary>Vou conseguir um resultado igual aos vídeos da página?</summary><p>Você vai aprender exatamente o método usado para criar esses vídeos. O resultado final depende das suas fotos, da sua prática e das ferramentas que você usar.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir o reembolso pela Kiwify.</p></details>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="w" style="text-align:center">
+  <h2 style="font-size:clamp(22px,5.4vw,30px)">O próximo vídeo que vai parar o feed<br><span class="gold">pode ser o seu.</span></h2>
+  <a class="cta" href="https://pay.kiwify.com.br/ZTiIEne" style="margin-top:18px">Começar agora por R$ 29,90<small>Garantia de 7 dias · acesso imediato</small></a>
+ </div>
+</section>
+
+<footer>© Diego Oliveira · Guia Prático: Criação de Vídeos com IA<br>Os vídeos desta página foram gerados com inteligência artificial e são exemplos do que o método permite criar. Valores citados são exemplos de mercado e não representam promessa de ganhos; resultados variam. Marcas citadas pertencem aos seus respectivos donos.</footer>
+
+<div class="sticky" id="st"><div class="p">Guia de Vídeos com IA<b>R$ 29,90</b></div><a href="https://pay.kiwify.com.br/ZTiIEne">Quero acesso</a></div>
+
+<script>
+(function(){
+ var v=document.getElementById('hv'),b=document.getElementById('um');
+ b.addEventListener('click',function(){ if(v.muted){v.muted=false;v.currentTime=0;v.play();b.textContent='🔇 Silenciar';} else {v.muted=true;b.textContent='🔊 Toque para ouvir';} });
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.target.tagName==='VIDEO'){ if(e.isIntersecting){var p=e.target.play(); if(p&&p.catch)p.catch(function(){});} else if(e.target!==v){e.target.pause();} } else if(e.isIntersecting){e.target.classList.add('on'); io.unobserve(e.target);} });},{threshold:.25});
+ document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+ document.querySelectorAll('.clip video').forEach(function(el){el.setAttribute('preload','metadata');io.observe(el)});
+ var st=document.getElementById('st');
+ window.addEventListener('scroll',function(){ st.classList.toggle('show', window.scrollY>window.innerHeight*0.9); },{passive:true});
+})();
+</script>
+</body>
+</html>
